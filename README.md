@@ -37,3 +37,7 @@ Approved task – Analysis and documentation in progress.
 Dataset: Store Sales India
 Source: Provided by the internship organization.
 Supporting Dataset: City Coordinates (provided with project files).
+
+## Dashboard Report
+
+[📊 View Geospatial Sales Analysis – India 2026](./Geospatial_Sales_Analysis_%E2%80%93_India___2026.pdf)
